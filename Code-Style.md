@@ -48,3 +48,5 @@ GTest needs to divide them.
 ## Include paths
 
 Please use in exported headers only headers also exported. If not, users cannot build their project due to undefined header files!
+
+Include internal headers in cpp or internal header files only!
