@@ -16,3 +16,17 @@ Please **don't** use:
 instead use:
 
 `#pragma once`
+
+### Class members
+Please name your class members like this:
+`_my_string`
+
+other example:
+
+```
+class Test {
+[...]
+private:
+  std::string _my_string;
+}
+```
