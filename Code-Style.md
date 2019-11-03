@@ -30,3 +30,14 @@ private:
   std::string _my_string;
 }
 ```
+
+# Includes
+
+Please include headers from project files in this style:
+`#include "myProject/test.h"`
+
+headers from system or other libraries:
+
+`#include <string>`
+
+GTest needs to divide them.
