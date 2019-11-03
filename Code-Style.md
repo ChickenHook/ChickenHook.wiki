@@ -33,6 +33,8 @@ private:
 
 # Includes
 
+## Include style
+
 Please include headers from project files in this style:
 
 `#include "myProject/test.h"`
@@ -42,3 +44,7 @@ headers from system or other libraries:
 `#include <string>`
 
 GTest needs to divide them.
+
+## Include paths
+
+Please use in exported headers only headers also exported. If not, users cannot build their project due to undefined header files!
