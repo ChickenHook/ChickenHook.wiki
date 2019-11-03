@@ -1,7 +1,7 @@
 # Code Style
 ### NULL vs nullptr
 
-Please use nullptr instead of NULL. NULL must not be defined in every toolchain!
+Please use nullptr instead of NULL. NULL is not defined in every toolchain!
 
 ### headers: pragma once
 
